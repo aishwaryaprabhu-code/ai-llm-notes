@@ -5,7 +5,6 @@ My notes on how AI, machine learning and large language models work, written in 
 ## Why this repo
 - Understand AI from the basics up to LLMs, RAG and agents.
 - Keep short notes and small experiments for each step.
-- Support my research work with a faculty member.
 
 ## Learning path
 | Step | Topic | Status |
