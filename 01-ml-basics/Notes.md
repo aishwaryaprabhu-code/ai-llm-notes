@@ -1,13 +1,28 @@
-##My notes
-1. Ai - any machine doing something that looks intelligent
-- ML - machine learning, learns pattern from data its a part of AI
--  DL - deep learning, it is ML with many layered neural networks, and is a part of ML
-2. ML learns from data (data + answer) -> rules(the model)
--  Normal programming follows fixed rules (rules + data) - > answers
-3. 7 step ML workflow
-   define -> collect data -> prepare data -> split data -> train the model -> evaluate(check accuracy) -> deploy and mentor
-4. Supervised learning uses labelled data to learn.
-- Unsupervised learning finds patterns without labels.
-- Reinforcement learning learns through rewards and penalties.
-5. Features are inputs, labels are correct answers, training teaches the model, and prediction gives an output.
-6. Overfitting means memorizing training data, so we test with new data to check how well the model works.
+## My Notes
+
+### 1. AI, ML and Deep Learning
+- **AI:** Any machine doing something that looks intelligent.
+- **ML:** Machine Learning learns patterns from data. It is a part of AI.
+- **DL:** Deep Learning uses neural networks with many layers. It is a part of ML.
+
+### 2. ML vs Normal Programming
+- **ML:** Data + Answers → Model (learned rules).
+- **Normal Programming:** Rules + Data → Answers.
+
+### 3. 7-Step ML Workflow
+Define → Collect Data → Prepare Data → Split Data → Train the Model → Evaluate (check accuracy) → Deploy and Monitor.
+
+### 4. Types of Machine Learning
+- **Supervised Learning:** Learns using labelled data.
+- **Unsupervised Learning:** Finds patterns without labels.
+- **Reinforcement Learning:** Learns through rewards and penalties.
+
+### 5. Basic ML Terms
+- **Features:** Inputs given to the model.
+- **Labels:** Correct answers.
+- **Training:** Teaching the model using data.
+- **Prediction:** The answer given by the model.
+
+### 6. Overfitting
+- Overfitting happens when a model memorizes training data instead of learning patterns.
+- We test using unseen data to check how well the model works on new examples.
