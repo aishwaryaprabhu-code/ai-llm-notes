@@ -22,10 +22,3 @@
 - Standard deviation helps understand data variation and is useful in data standardisation.
 formula = (x - x.mean()) / x.std()
 
-Inputs       Weight Matrix       Outputs
-
- x1  ───┐     [ w11  w12 ]  ───>   y1
- x2  ───┼──>  [ w21  w22 ]  ───>   y2
- x3  ───┘
-
-          W @ x + b
