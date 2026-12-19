@@ -27,3 +27,7 @@ Row 2  │    7     │    8     │    9     │
 - `A[:, 1]` → Selects the second column.
 - `A[1, 1]` → Selects the element at row 1, column 1.
 - `A.shape` → Returns `(3, 3)`.
+
+### For pyhton practise of numPy, pandas
+
+refer to python-practice repository
